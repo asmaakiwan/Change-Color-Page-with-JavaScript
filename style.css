@@ -1,0 +1,72 @@
+body {
+  /* background: linear-gradient(green, blue, black); */
+  /* background: linear-gradient(pink,purple,wheat,rgb(0, 174, 255)); */
+  background-color: deepskyblue;
+  color: aliceblue;
+  margin: 0;
+  padding: 100px;
+  width: 100%;
+  font-family: sans-serif;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+h1 {
+  background: repeating-linear-gradient(rgb(0, 157, 255), pink);
+  text-align: center;
+  border: 2px solid rgb(0, 157, 255);
+  border-radius: 8px;
+}
+.MyParagrph,
+p {
+  background-color: pink;
+  padding: 50px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+.MyParagrph,
+p:hover {
+  transition: transform 0.3s ease;
+  transform: scale(1.05);
+}
+.container {
+  overflow-x: auto;
+  font-size: 18px;
+  padding: 20px;
+  border-radius: 8px;
+}
+.container table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid pink;
+  background-color: rgba(0, 0, 22, 0.01);
+}
+.container th,
+.container td {
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 12px 16px;
+  text-align: center;
+}
+.container th {
+  background-color: #7deafa;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.container tbody tr:hover {
+  background-color: pink;
+}
+.container-02 {
+  padding: 20px 16px;
+  border: 3px solid pink;
+}
+#colorB,
+#colorP {
+  border-radius: 8px;
+  background-color: pink;
+}
